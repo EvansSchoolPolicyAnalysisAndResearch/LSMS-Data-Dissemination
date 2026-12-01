@@ -1,5 +1,10 @@
 # LSMS Data Dissemination
 
+## Citation
+University of Washington, Evans Policy Analysis and Research Group (EPAR) (2026) Living Standards Measurement Study - Integrated Surveys on Agriculture: Processed Datasets for Ethiopia ESS, Malawi IHS/IHPS, Nigeria GHS, Tanzania NPS, and Uganda NPS from 2009-2025.
+
+## Sumary
+
 Part of EPAR's mission includes a "commitment to open access tools and broadly
 accessible dissemination." We hope to empower people in developing countries to
 make use of the data we create. As part of that mission we have created this
@@ -14,7 +19,7 @@ include the SHA of the code repository commit that was used to generate the upda
 snapshot and the raw data versions noted in the do file header and readme should produce identical results. 
 
 See the spreadsheet for compiled summary statistics across all waves; these estimates are also available using our
-[AgQuery](https://www.agquery.org) tool and our more interactive [AgQuery+ tool](https://www.agquery.org/agqueryplus) (in beta, estimates produced from this application may vary from the estimates provided here).
+[AgQuery](https://www.agquery.org) tool.
 This spreadsheet also contains summarized construction decisions for several indicators; see the individual wave readme files in the code repository for additional
 detail and summaries of wave-specific challenges that we have encountered. The code table of contents provides some guidance
 if you wish to construct some indicators using your own assumptions.
